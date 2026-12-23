@@ -66,7 +66,8 @@ HTML_PAGE = """
     </style>
 </head>
 <body>
-    <h1>Student Task Tracker</h1>
+    <h1>Student Task Tracker - Version 2</h1>
+<p>Organize your daily tasks and improve your productivity!</p>
     <p>Organize your academic tasks in one place.</p>
 
     <div class="panel">
